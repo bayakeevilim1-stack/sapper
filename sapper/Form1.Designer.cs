@@ -32,11 +32,11 @@
             this.lblPlayer = new System.Windows.Forms.Label();
             this.btnStats = new System.Windows.Forms.Button();
             this.panelTop = new System.Windows.Forms.Panel();
-            this.panelField = new System.Windows.Forms.Panel();
-            this.lblMines = new System.Windows.Forms.Label();
-            this.cmbLevel = new System.Windows.Forms.ComboBox();
-            this.lblTime = new System.Windows.Forms.Label();
             this.btnNewGame = new System.Windows.Forms.Button();
+            this.lblTime = new System.Windows.Forms.Label();
+            this.cmbLevel = new System.Windows.Forms.ComboBox();
+            this.lblMines = new System.Windows.Forms.Label();
+            this.panelField = new System.Windows.Forms.Panel();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panelTop.SuspendLayout();
             this.SuspendLayout();
@@ -52,7 +52,7 @@
             // 
             // btnStats
             // 
-            this.btnStats.Location = new System.Drawing.Point(713, 9);
+            this.btnStats.Location = new System.Drawing.Point(90, 64);
             this.btnStats.Name = "btnStats";
             this.btnStats.Size = new System.Drawing.Size(75, 23);
             this.btnStats.TabIndex = 1;
@@ -73,34 +73,14 @@
             this.panelTop.Size = new System.Drawing.Size(800, 100);
             this.panelTop.TabIndex = 2;
             // 
-            // panelField
+            // btnNewGame
             // 
-            this.panelField.Location = new System.Drawing.Point(0, 352);
-            this.panelField.Name = "panelField";
-            this.panelField.Size = new System.Drawing.Size(200, 100);
-            this.panelField.TabIndex = 3;
-            // 
-            // lblMines
-            // 
-            this.lblMines.AutoSize = true;
-            this.lblMines.Location = new System.Drawing.Point(47, 9);
-            this.lblMines.Name = "lblMines";
-            this.lblMines.Size = new System.Drawing.Size(46, 13);
-            this.lblMines.TabIndex = 4;
-            this.lblMines.Text = "Мин: 10";
-            // 
-            // cmbLevel
-            // 
-            this.cmbLevel.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbLevel.FormattingEnabled = true;
-            this.cmbLevel.Items.AddRange(new object[] {
-            "Новичок",
-            "Любитель",
-            "Профессионал"});
-            this.cmbLevel.Location = new System.Drawing.Point(480, 9);
-            this.cmbLevel.Name = "cmbLevel";
-            this.cmbLevel.Size = new System.Drawing.Size(121, 21);
-            this.cmbLevel.TabIndex = 5;
+            this.btnNewGame.Location = new System.Drawing.Point(0, 64);
+            this.btnNewGame.Name = "btnNewGame";
+            this.btnNewGame.Size = new System.Drawing.Size(75, 23);
+            this.btnNewGame.TabIndex = 7;
+            this.btnNewGame.Text = "Новая игра";
+            this.btnNewGame.UseVisualStyleBackColor = true;
             // 
             // lblTime
             // 
@@ -111,14 +91,34 @@
             this.lblTime.TabIndex = 6;
             this.lblTime.Text = "Время: 0";
             // 
-            // btnNewGame
+            // cmbLevel
             // 
-            this.btnNewGame.Location = new System.Drawing.Point(620, 9);
-            this.btnNewGame.Name = "btnNewGame";
-            this.btnNewGame.Size = new System.Drawing.Size(75, 23);
-            this.btnNewGame.TabIndex = 7;
-            this.btnNewGame.Text = "Новая игра";
-            this.btnNewGame.UseVisualStyleBackColor = true;
+            this.cmbLevel.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbLevel.FormattingEnabled = true;
+            this.cmbLevel.Items.AddRange(new object[] {
+            "Новичок",
+            "Любитель",
+            "Профессионал"});
+            this.cmbLevel.Location = new System.Drawing.Point(0, 37);
+            this.cmbLevel.Name = "cmbLevel";
+            this.cmbLevel.Size = new System.Drawing.Size(121, 21);
+            this.cmbLevel.TabIndex = 5;
+            // 
+            // lblMines
+            // 
+            this.lblMines.AutoSize = true;
+            this.lblMines.Location = new System.Drawing.Point(47, 9);
+            this.lblMines.Name = "lblMines";
+            this.lblMines.Size = new System.Drawing.Size(46, 13);
+            this.lblMines.TabIndex = 4;
+            this.lblMines.Text = "Мин: 10";
+            // 
+            // panelField
+            // 
+            this.panelField.Location = new System.Drawing.Point(0, 352);
+            this.panelField.Name = "panelField";
+            this.panelField.Size = new System.Drawing.Size(200, 100);
+            this.panelField.TabIndex = 3;
             // 
             // timer1
             // 

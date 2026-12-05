@@ -8,7 +8,7 @@ namespace sapper
     {
         // подставьте свой пароль от MySQL
         const string ConnStr =
-            "Server=localhost;Port=3306;Database=saper;Uid=root;Pwd=ВАШ_ПАРОЛЬ;CharSet=utf8mb4;";
+            "Server=localhost;Port=3306;Database=saper;Uid=root;Pwd=1234;CharSet=utf8mb4;";
 
         // находит игрока по имени или создаёт нового, возвращает его id
         public static int GetOrCreatePlayer(string name)
